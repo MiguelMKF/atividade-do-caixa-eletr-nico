@@ -1,4 +1,3 @@
-// Caixa Eletrônico
 window.onload = function() {
     var valor = parseInt(prompt("Digite o valor em reais:"));
     var notas = [100, 50, 20, 10, 5, 2, 1];
